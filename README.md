@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Attakorah
-- 👀 I’m interested in web-development
-- 🌱 I’m currently learning html,css and javascript ...
-- 💞️ I’m looking to collaborate on web-development
+- 👀 I’m a computer science student with a background in full-stack PHP development
+- 🌱 I’m currently transitioning into AI, focusing on building AI-powered web applications that solve real-world problems.
+- 💞️ I’m looking to collaborate on full-stack development and AI
 - 📫 How to reach me attakorah2005@gmail.com
 
 <!---
